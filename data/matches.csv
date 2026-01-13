@@ -1,0 +1,17 @@
+match_id;team1;team2;score1;score2;winner;date
+1;Netherlands;USA;3;1;1;03/12/2022
+2;Australia;Argentina;1;2;2;03/12/2022
+3;France;Poland;3;1;1;04/12/2022
+4;England;Senegal;3;0;1;04/12/2022
+5;Japan;Croatia;1;1;0;05/12/2022
+6;Brazil;South Korea;4;1;1;05/12/2022
+7;Morocco;Spain;0;0;0;06/12/2022
+8;Portugal;Switzerland;6;1;1;06/12/2022
+9;Croatia;Brazil;1;1;0;09/12/2022
+10;Netherlands;Argentina;2;2;0;09/12/2022
+11;England;France;1;2;2;10/12/2022
+12;Portugal;Morocco;0;1;2;10/12/2022
+13;Argentina;Croatia;3;0;1;13/12/2022
+14;France;Morocco;2;0;1;14/12/2022
+15;Croatia;Morocco;2;1;1;17/12/2022
+16;Argentina;France;3;3;0;18/12/2022
